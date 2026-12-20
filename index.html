@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My favorite movies to watch</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300italic,700,700italic">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/milligram/1.4.1/milligram.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fa-solid fa-film" aria-hidden="true"></i> My favorite movies to watch</h1>
+            <hr>
+        </div>
+    
+    </header>
+    <main>
+        <div class="container">
+            <div class="row">
+                <div class="column movies-column">
+                    <h3><i class="fa-solid fa-list" aria-hidden="true"></i> Titles</h3>
+                    <ul id="moviesList">
+
+                    </ul>
+                    <button onclick="deleteSelected()"><i class="fa-solid fa-trash" aria-hidden="true"></i> Delete selected</button>
+                </div>
+                <div class="column column-offset-10">
+                    <h3><i class="fa-solid fa-file-circle-plus" aria-hidden="true"></i> Add movie</h3>
+                    <i class="fa-solid fa-heading" aria-hidden="true"></i> Title: <input type="text" id="inputTitle"><br>
+                    <i class="fa-solid fa-calendar" aria-hidden="true"></i> Year: <input type="text" id="inputYear"><br>
+                    <i class="fa-solid fa-users" aria-hidden="true"></i> Actors: <input type="text" id="inputActors"><br>
+                    <hr>
+                    <button onclick="addMovie()"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            <hr>
+            <p>&copy; My Movie Database. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
